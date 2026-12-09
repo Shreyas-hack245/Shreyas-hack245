@@ -29,9 +29,8 @@
 [<a href="https://medium.com/@Sn1ck3rd00dl3">+</a>] Medium
 [<a href="https://learn.cylabacademy.org/users/snick3rd00dl3">+</a>] CyLab Security Academy
 
-</pre>
 
-```
+ 
 ┌──(snickerdoodle㉿kali)-[~/shrutzz]
 └─$ cat Security_Domains.txt
 
@@ -57,4 +56,5 @@ OBSESSION BEATS THE TALENT EVERYTIME.
 IF YOU GAVE UP, YOU NEVER REALLY WANTED IT.
 
 BELIEVE YOUR INSTINCTS.
-```
+ </pre>
+

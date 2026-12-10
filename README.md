@@ -7,16 +7,12 @@
   />
 </h1>
 
----
-
-## About Me
+ ## About Me
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&pause=1500&color=00D9FF&center=true&vCenter=true&width=900&lines=I'm+noob"
-  alt="About Me"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&pause=1500&color=00FF9C&left=true&vCenter=true&width=900&lines=Just+a+N00B,+Leading+N00B_B00N"
+  alt="About Me "
 />
-
-
 
 <pre>
 ┌──(snickerdoodle㉿kali)-[~/shrutzz]
@@ -28,11 +24,9 @@
 [<a href="https://cyberdefenders.org/p/snickerdoodle/">+</a>] CyberDefenders
 [<a href="https://medium.com/@Sn1ck3rd00dl3">+</a>] Medium
 [<a href="https://learn.cylabacademy.org/users/snick3rd00dl3">+</a>] CyLab Security Academy
-
-
  
 ┌──(snickerdoodle㉿kali)-[~/shrutzz]
-└─$ cat Security_Domains.txt
+└─$ cat What_I_Work_With.txt
 
 [+] Reverse Engineering
 [+] Malware Analysis
@@ -57,4 +51,3 @@ IF YOU GAVE UP, YOU NEVER REALLY WANTED IT.
 
 BELIEVE YOUR INSTINCTS.
  </pre>
-

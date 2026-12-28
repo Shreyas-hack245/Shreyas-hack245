@@ -18,36 +18,23 @@
 ┌──(snickerdoodle㉿kali)-[~/shrutzz]
 └─$ cat My_Digital_Presence.txt
 
-[<a href="https://www.linkedin.com/in/shreyas-bhat-488383369">+</a>] LinkedIn
-[<a href="mailto:shreyasbhat404@gmail.com">+</a>] Email
-[<a href="https://tryhackme.com/p/Sn1ck3rD00DL3">+</a>] TryHackMe
-[<a href="https://cyberdefenders.org/p/snickerdoodle/">+</a>] CyberDefenders
-[<a href="https://medium.com/@Sn1ck3rd00dl3">+</a>] Medium
-[<a href="https://learn.cylabacademy.org/users/snick3rd00dl3">+</a>] CyLab Security Academy
+[<a href="https://tryhackme.com/p/Sn1ck3rD00DL3">+</a>] TryHackMe               [<a href="https://learn.cylabacademy.org/users/snick3rd00dl3">+</a>] CyLab Security Academy      [<a href="https://cyberdefenders.org/p/snickerdoodle/">+</a>] CyberDefenders          [<a href="https://medium.com/@Sn1ck3rd00dl3">+</a>] Medium 
+
  
 ┌──(snickerdoodle㉿kali)-[~/shrutzz]
-└─$ cat What_I_Work_With.txt
+└─$ cat What_I_Work_With.txt  
 
-[+] Reverse Engineering
-[+] Malware Analysis
-[+] Web Application Security
-[+] Network Security
-[+] Cloud Security
-[+] Digital Forensics
-[+] Cryptography
-[+] Binary Exploitation
-[+] Steganography
-[+] OSINT
-[+] Penetration Testing
-[+] Threat Intelligence
-[+] Vulnerability Research
+[+] Reverse Engineering     [+] Vulnerability Research      [+] Quantum Cryptography    [+] Malware Analysis  
+
+[+] Penetration Testing     [+] Web Application Security    [+] Binary Exploitation     [+] Digital Forensics 
+ 
+[+] Threat Intelligence     [+] Open Source Intelligence    [+] Network Security        [+] Cloud Security        
+
 
 ┌──(snickerdoodle㉿kali)-[~/shrutzz]
 └─$ ./snickerdoodle.sh
+  
+[+] I Love .....zz
 
-OBSESSION BEATS THE TALENT EVERYTIME.
 
-IF YOU GAVE UP, YOU NEVER REALLY WANTED IT.
-
-BELIEVE YOUR INSTINCTS.
  </pre>
